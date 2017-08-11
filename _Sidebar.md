@@ -3,6 +3,7 @@
 * [[시스템 기획]]
 * [[시스템 설계]]
 * [[Git]]
+* [[Commit-message-convention]]
 * [[Spring]]
 * [[ORM]]
 * [[JAVA]]
