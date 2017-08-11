@@ -24,4 +24,5 @@ Eclipse Local Project를 Git에 연동하기
 
 로컬 저장소의 Project to Eclipse
 
-# 3. 
+# 3. [git-flow](https://danielkummer.github.io/git-flow-cheatsheet/index.ko_KR.html)
+> [Vincent Driessen’s의 branching model](http://nvie.com/posts/a-successful-git-branching-model/)을 적용하여 고수준으로 저장소를 관리하기 위한 Git 확장 콜렉션
