@@ -1,4 +1,3 @@
-# Commit message convention
 다음의 규칙들을 지켜가며 commit을 하자.
 * [제목의 형식](#제목의-형식)
     * **50자를 넘기지 말자**
