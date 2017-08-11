@@ -49,7 +49,7 @@
 ### package
 1. 사소한 여러부분을 나누기 뭐해 동시에 commit할 경우 **(비권장)**
 ```
-[package] tiny fixs of Si class, Gong class
+[package] tiny fixes of Si class, Gong class
 ```
 
 ## 제목과 본문의 관계
