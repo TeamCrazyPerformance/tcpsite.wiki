@@ -105,14 +105,16 @@
 ## 코드 블럭
 
 코드 블럭을 생성하려면 해당 내용 앞에 공백 4칸을 넣어준다.
-
+추가. 공백도 가능하지만 ``를 사용하여 코드 블럭을 만들 수도 있다.
          //codeblock
          printf("Hello, World!\n")
+    `printf("Hello, World!\n")
 
 결과
 
     //codeblock
     printf("Hello, World!\n")
+`printf("Hello, World!\n")
 
 
 
