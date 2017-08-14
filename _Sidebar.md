@@ -7,6 +7,7 @@
 * [[ORM]]
 * [[JAVA]]
 * [[DataBase]]
+* [[Eclipse]]
 * [[Git]]
 * [[Commit-message-convention]]
 * [[Swift]]
